@@ -10,7 +10,7 @@ in Unicode.\
 
 Name:           %{fontname}-fonts
 Version:        20161022
-Release:        7%{?dist}
+Release:        7%{?dist}.1
 Summary:        Hinted and Non Hinted OpenType fonts for Unicode scripts
 Group:          User Interface/X
 License:        OFL
@@ -396,6 +396,12 @@ done
 
 
 %changelog
+* Mon Jun  8 2020 Akira TAGOH <tagoh@redhat.com> - 20161022-7.1
+- Add CI tests
+  Resolves: rhbz#1682152
+- Fix typos in fontconfig config for Kannada
+  Resolves: rhbz#1764502
+
 * Thu Apr  5 2018 Jens Petersen <petersen@redhat.com> - 20161022-7
 - change the Sinhala fontconfig priority to 65 (#1450802)
 
