@@ -16,7 +16,7 @@ in Unicode.\
 
 Name:           %{fontname}-fonts
 Version:        20201206
-Release:        3%{?dist}
+Release:        4%{?dist}
 Summary:        Hinted and Non Hinted OpenType fonts for Unicode scripts
 License:        OFL
 URL:            https://github.com/googlefonts/noto-fonts/
@@ -891,6 +891,10 @@ done
 
 
 %changelog
+* Wed May 18 2022 Akira TAGOH <tagoh@redhat.com> - 20201206-4
+- Rebuilt to ship google-noto-sans-symbols2-fonts in CRB.
+  Resolves: rhbz#2082681
+
 * Mon Aug 09 2021 Mohan Boddu <mboddu@redhat.com> - 20201206-3
 - Rebuilt for IMA sigs, glibc 2.34, aarch64 flags
   Related: rhbz#1991688
